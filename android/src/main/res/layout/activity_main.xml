@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0F12">
+
+    <!-- Top Bar -->
+    <include
+        android:id="@+id/main_top_bar"
+        layout="@layout/top_bar" />
+
+    <!-- Main Content Container -->
+    <FrameLayout
+        android:id="@+id/main_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/main_top_bar" />
+
+    <!-- Game Details Panel (Slide-in) -->
+    <include
+        android:id="@+id/details_panel"
+        layout="@layout/game_details_panel"
+        android:visibility="gone" />
+
+    <!-- Settings Screen -->
+    <include
+        android:id="@+id/settings_screen"
+        layout="@layout/settings_screen"
+        android:visibility="gone" />
+
+</RelativeLayout>

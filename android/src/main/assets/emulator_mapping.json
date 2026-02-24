@@ -1,0 +1,11 @@
+{
+  "gba": "com.retroarch",
+  "nds": "com.dsemu.drastic",
+  "iso": "org.ppsspp.ppsspp",
+  "pbp": "org.ppsspp.ppsspp",
+  "n64": "com.aspiegames.n64.pro",
+  "nes": "com.retroarch",
+  "snes": "com.retroarch",
+  "md": "com.retroarch",
+  "gen": "com.retroarch"
+}
